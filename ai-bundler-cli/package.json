@@ -1,0 +1,16 @@
+{
+  "name": "ai-bundler",
+  "version": "1.0.0",
+  "main": "bin/index.js",
+  "bin": {
+    "bundler": "bin/index.js"
+  },
+  "description": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Sasi",
+  "license": "ISC",
+  "type": "commonjs"
+}
